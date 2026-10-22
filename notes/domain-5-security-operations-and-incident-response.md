@@ -7,22 +7,22 @@ The day-to-day defensive domain: protecting data through its life, watching for 
 - **Classification**: sort data by sensitivity and value; the class sets access, encryption, storage, transport, and destruction rules. **Classification first, protection follows.**
   - Commercial: public → internal → confidential → restricted (names vary). Government: unclassified → confidential → secret → top secret.
 - **Labeling**: puts the class on the asset (header, metadata, sticker) so handlers know the rules.
-- **Data states:** *at rest* (stored; disk or database encryption), *in transit* (crossing a network; TLS), *in use* (in memory; endpoint hardening and access control). In use is hardest, because processing normally needs readable data.
+- **Data states:** _at rest_ (stored; disk or database encryption), _in transit_ (crossing a network; TLS), _in use_ (in memory; endpoint hardening and access control). In use is hardest, because processing normally needs readable data.
 - **Masking**: hides some or all characters of a displayed value (card shown as ****-4321). Typical uses: restricting what staff in lower-privilege roles can view, and producing safe test data. No key and no reversal for the viewer, and the real value still exists.
 - **Sanitization**: makes data unrecoverable, even forensically, before media is reused, sold, or discarded.
   - **Delete, empty recycle bin, quick format ≠ sanitization.** Only pointers go; the bits stay.
-  - *Overwriting (wiping)*: new patterns over every location; media reusable.
-  - *Degaussing*: magnetic field scrambles HDDs and tapes, usually ruining them. **Useless on SSDs and optical discs.**
-  - *Physical destruction*: shred, pulverize, incinerate. Most certain; for the most sensitive data.
+  - _Overwriting (wiping)_: new patterns over every location; media reusable.
+  - _Degaussing_: magnetic field scrambles HDDs and tapes, usually ruining them. **Useless on SSDs and optical discs.**
+  - _Physical destruction_: shred, pulverize, incinerate. Most certain; for the most sensitive data.
   - Cryptographic erasure (destroy the key) also exists; the three above are the core set.
 
-| | Symmetric | Asymmetric | Hashing |
-|---|---|---|---|
-| Keys | One shared secret | Public + private pair | None |
-| Reversible | Yes, same key | Yes, with the paired key | No, one-way |
-| Main job | Bulk confidentiality | Key exchange, digital signatures | Integrity |
-| Speed | Fast | Slow | Fast |
-| Standard example | AES | RSA | SHA-256 |
+|                  | Symmetric            | Asymmetric                       | Hashing     |
+| ---------------- | -------------------- | -------------------------------- | ----------- |
+| Keys             | One shared secret    | Public + private pair            | None        |
+| Reversible       | Yes, same key        | Yes, with the paired key         | No, one-way |
+| Main job         | Bulk confidentiality | Key exchange, digital signatures | Integrity   |
+| Speed            | Fast                 | Slow                             | Fast        |
+| Standard example | AES                  | RSA                              | SHA-256     |
 
 - **Symmetric** weakness = **key distribution**: both sides need the same secret, one per pair of parties.
 - **Asymmetric**: anyone encrypts with your public key; only your private key decrypts. Signing with the private key gives authentication, integrity, and non-repudiation.
@@ -38,26 +38,26 @@ The day-to-day defensive domain: protecting data through its life, watching for 
 
 - **Logs** record events (logins, file access, connections, errors); **monitoring** reviews them continuously. Logs also serve accountability, troubleshooting, compliance, and evidence.
 - Protect logs: copy them to a central store attackers on a host cannot alter, and synchronize clocks so timelines line up.
-- **SIEM** jobs: *aggregate* events from many sources, *normalize* formats, *correlate* related events, *alert* analysts. It detects; it does not block.
+- **SIEM** jobs: _aggregate_ events from many sources, _normalize_ formats, _correlate_ related events, _alert_ analysts. It detects; it does not block.
 - **SOC**: the team that watches, investigates, and escalates. SOC = people; SIEM = their tool.
 - **Triage**: rank alerts by **severity** and **business impact**. Malware on a server with customer financial data outranks the same alert on an isolated test box.
   - **Incident use cases** (ransomware behavior, brute force, exfiltration) predefine sources, triggers, priority, and next steps.
   - Outcome: false positive, benign, or escalate.
 - **Correlation**: failed logins, then a foreign login, then a new admin account, then a big upload = one critical incident. Requiring several signals also **cuts false positives** and alert fatigue.
 
-| Actor | Profile | Usual motive |
-|---|---|---|
-| Nation-state / APT | Funded, stealthy, long-term presence | Espionage, sabotage |
-| Organized crime | Ransomware and fraud as a business | Money |
-| Hacktivist | Attacks for a cause | Ideology, protest |
-| Insider | Has legitimate access | Revenge, money, coercion, carelessness |
-| Script kiddie | Runs others' tools | Notoriety, thrills |
+| Actor              | Profile                              | Usual motive                           |
+| ------------------ | ------------------------------------ | -------------------------------------- |
+| Nation-state / APT | Funded, stealthy, long-term presence | Espionage, sabotage                    |
+| Organized crime    | Ransomware and fraud as a business   | Money                                  |
+| Hacktivist         | Attacks for a cause                  | Ideology, protest                      |
+| Insider            | Has legitimate access                | Revenge, money, coercion, carelessness |
+| Script kiddie      | Runs others' tools                   | Notoriety, thrills                     |
 
 - Insiders are dangerous because of access, not skill. APTs are defined by persistence and stealth.
 - **Cyber threat intelligence (CTI)**: threat data turned into **actionable** knowledge. A list of bad IPs is data; "this group is phishing our sector, tighten email filtering" is intelligence.
-  - *Strategic*: executives, long-term trends.
-  - *Operational*: security managers and IR, current campaigns and methods.
-  - *Tactical*: SOC and tools, IOCs (hashes, domains, IPs) for the SIEM.
+  - _Strategic_: executives, long-term trends.
+  - _Operational_: security managers and IR, current campaigns and methods.
+  - _Tactical_: SOC and tools, IOCs (hashes, domains, IPs) for the SIEM.
 - **MITRE ATT&CK**: public knowledge base of adversary behavior. **Tactic** = goal (why); **technique** = method (how).
 - **Cyber Kill Chain** (Lockheed Martin), 7 stages: Reconnaissance → Weaponization → Delivery → Exploitation → Installation → Command and control → Actions on objectives. Cut any link and the intrusion fails.
 - **Cues:** "collects and correlates logs" → SIEM; "ransom" → organized crime; "defacement over a policy" → hacktivist; "patient, funded, state secrets" → APT.
@@ -80,7 +80,7 @@ The day-to-day defensive domain: protecting data through its life, watching for 
 - **Data-handling policy** supports IR: flags sensitive data, sets log retention so evidence exists, limits access to collected material. When legal action is possible, isolate a machine rather than wiping it.
 - **Chain of custody**: unbroken written record of who collected each evidence item, when, how, where it was kept, and who touched it since. A gap can make evidence inadmissible.
 - **Testing the plan** (part of Preparation):
-  - *Tabletop*: facilitator walks the team through a scripted scenario; production untouched. Cheap and safe; exposes gaps like missing after-hours authority or unanswered legal questions.
+  - _Tabletop_: facilitator walks the team through a scripted scenario; production untouched. Cheap and safe; exposes gaps like missing after-hours authority or unanswered legal questions.
   - Simulations and full-scale exercises take real actions under control.
   - Findings are documented and fed into plan updates.
 - **Cues:** "discussion-based rehearsal" → tabletop; "documented evidence handling" → chain of custody; "harm to CIA" → incident.
@@ -91,13 +91,13 @@ The day-to-day defensive domain: protecting data through its life, watching for 
 
 - **Asset inventory** comes first: an asset nobody knows about goes unpatched, unmonitored, and unassessed. Record type, owner, location, versions, data classification, criticality; keep it current with reviews and automated discovery.
 
-| Lifecycle stage | Security work |
-|---|---|
-| Acquisition | Vet the vendor, add to inventory, assign an owner |
-| Deployment | Build to baseline, harden, patch before go-live |
-| Use | Monitor, control access, keep the record accurate |
-| Maintenance | Patch and update via change management |
-| Disposal | Sanitize or destroy media, remove from inventory |
+| Lifecycle stage | Security work                                     |
+| --------------- | ------------------------------------------------- |
+| Acquisition     | Vet the vendor, add to inventory, assign an owner |
+| Deployment      | Build to baseline, harden, patch before go-live   |
+| Use             | Monitor, control access, keep the record accurate |
+| Maintenance     | Patch and update via change management            |
+| Disposal        | Sanitize or destroy media, remove from inventory  |
 
 - **End of life (EOL)**: vendor support ends, so **no more security patches**. **Replace** before the date; if you can't yet, **isolate** (restricted segment, no internet, minimal connections, monitoring) as a stopgap. More scanning fixes nothing.
 - **Disposal**: overwrite, degauss, or destroy; document it; get a certificate of destruction from third parties. Remember printer drives, phones, and USB sticks.
@@ -114,23 +114,23 @@ The day-to-day defensive domain: protecting data through its life, watching for 
 ## Understand security testing
 
 - Legitimate testing is **authorized, scoped (rules of engagement), and documented**. Without permission it is an attack.
-- **Teams:** *red* plays the attacker, usually unannounced; *blue* monitors, detects, responds; *purple* is red and blue **collaborating** in real time to tune detection. Purple is not a separate team or a referee.
+- **Teams:** _red_ plays the attacker, usually unannounced; _blue_ monitors, detects, responds; _purple_ is red and blue **collaborating** in real time to tune detection. Purple is not a separate team or a referee.
 
-| | Vulnerability scan | Penetration test |
-|---|---|---|
-| Who | Automated tool | Skilled people with tools |
-| Action | Identifies known weaknesses | Exploits them to prove impact |
-| Coverage | Broad, shallow | Narrow, deep |
-| Frequency | Regular, frequent | Periodic or after major change |
+|           | Vulnerability scan          | Penetration test               |
+| --------- | --------------------------- | ------------------------------ |
+| Who       | Automated tool              | Skilled people with tools      |
+| Action    | Identifies known weaknesses | Exploits them to prove impact  |
+| Coverage  | Broad, shallow              | Narrow, deep                   |
+| Frequency | Regular, frequent           | Periodic or after major change |
 
 - Scans can raise false positives and miss business-logic or chained flaws. A pen test often starts with a scan.
 - **SAST** (static): reads source code **without running it**, early in development, pinpointing file and line.
 - **DAST** (dynamic): attacks the **running application** from outside, no source needed; finds runtime and configuration issues.
 - **Threat modeling**: find threats **during design**, before anything is built. **STRIDE** = S Spoofing, T Tampering, R Repudiation, I Information disclosure, D Denial of service, E Elevation of privilege.
 - **Physical penetration testing** targets people and premises:
-  - *Phishing*: simulated lures; measures clicks and reports.
-  - *Tailgating*: slipping through a secured door behind an authorized person. *Piggybacking*, where distinguished, means the insider knowingly lets them in.
-  - *Impersonation*: posing as a courier, technician, new hire, or executive.
+  - _Phishing_: simulated lures; measures clicks and reports.
+  - _Tailgating_: slipping through a secured door behind an authorized person. _Piggybacking_, where distinguished, means the insider knowingly lets them in.
+  - _Impersonation_: posing as a courier, technician, new hire, or executive.
 - **Cues:** "simulates attackers" → red; "share findings to improve" → purple; "without running it" → SAST; "running application" → DAST; "exploit, demonstrate impact" → pen test; "still being designed" → threat modeling.
 - **Trap:** blended definitions (a scan that exploits, a static tool testing runtime behavior) are distractors.
 

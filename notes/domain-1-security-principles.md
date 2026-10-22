@@ -6,11 +6,11 @@ The most heavily weighted CC domain, and the vocabulary base for the other four.
 
 - **CIA triad**: the three goals every control serves.
 
-| Property | Plain meaning | Main controls | What breaks it |
-|---|---|---|---|
-| Confidentiality | Only authorized parties can read it | Encryption, access control, classification labels | Sniffing, stolen laptops, phishing, shoulder surfing, oversharing |
-| Integrity | Data is accurate and unaltered | Hashing, digital signatures, input validation, change control | Tampering, corruption, bad scripts, typing errors |
-| Availability | Usable by authorized people when needed | Redundancy, backups, UPS, DR sites, capacity planning | DoS/DDoS, ransomware, power loss, hardware failure, disasters |
+| Property        | Plain meaning                           | Main controls                                                 | What breaks it                                                    |
+| --------------- | --------------------------------------- | ------------------------------------------------------------- | ----------------------------------------------------------------- |
+| Confidentiality | Only authorized parties can read it     | Encryption, access control, classification labels             | Sniffing, stolen laptops, phishing, shoulder surfing, oversharing |
+| Integrity       | Data is accurate and unaltered          | Hashing, digital signatures, input validation, change control | Tampering, corruption, bad scripts, typing errors                 |
+| Availability    | Usable by authorized people when needed | Redundancy, backups, UPS, DR sites, capacity planning         | DoS/DDoS, ransomware, power loss, hardware failure, disasters     |
 
 - **Pairings to memorize:** encryption → confidentiality; hashing → integrity; backups and redundancy → availability.
 - The three properties compete. More login steps and tighter permissions improve confidentiality but can slow or block legitimate users (availability). A hospital has to protect both at once.
@@ -21,11 +21,11 @@ The most heavily weighted CC domain, and the vocabulary base for the other four.
   - Site flooded offline → availability.
 - **Integrity failures need no attacker.** A clerk's typo or a failing disk counts.
 - **AAA, always in this order:**
-  - *Authentication*: prove the identity you claimed. Identification (entering a username) comes just before it.
-  - *Authorization*: decide what that proven identity may do (permissions, ACLs, roles).
-  - *Accounting*: record what it actually did (logs, audit trails). It detects and supports investigation. It does not block anything.
+  - _Authentication_: prove the identity you claimed. Identification (entering a username) comes just before it.
+  - _Authorization_: decide what that proven identity may do (permissions, ACLs, roles).
+  - _Accounting_: record what it actually did (logs, audit trails). It detects and supports investigation. It does not block anything.
 - **Authentication factors:** something you know (password, PIN), something you have (smart card, security key, phone code), something you are (biometric).
-- **MFA = two or more *different* factor types.** Password plus PIN is still single-factor, because both are "know." Count the categories, not the prompts.
+- **MFA = two or more _different_ factor types.** Password plus PIN is still single-factor, because both are "know." Count the categories, not the prompts.
 - **Non-repudiation**: the actor cannot credibly deny the action. The main mechanism is the **digital signature**, which is made with the signer's private key and checked with the public key. It also proves origin and integrity.
   - It fails with shared accounts. Logs can show the account acted, but not which person did.
 - **Privacy vs confidentiality:**
@@ -40,33 +40,33 @@ The most heavily weighted CC domain, and the vocabulary base for the other four.
 ## Understand risk management concepts
 
 - **Vocabulary:**
-  - *Asset*: anything of value (hardware, data, people, facilities, reputation).
-  - *Threat*: a potential cause of harm (malware, flood, careless insider). A *threat actor* is the entity behind an intentional threat. Natural events have no actor.
-  - *Vulnerability*: a weakness a threat could exploit (unpatched server, weak password rules, untrained user, propped-open door).
-  - *Likelihood*: how probable exploitation is. *Impact*: how much harm results.
+  - _Asset_: anything of value (hardware, data, people, facilities, reputation).
+  - _Threat_: a potential cause of harm (malware, flood, careless insider). A _threat actor_ is the entity behind an intentional threat. Natural events have no actor.
+  - _Vulnerability_: a weakness a threat could exploit (unpatched server, weak password rules, untrained user, propped-open door).
+  - _Likelihood_: how probable exploitation is. _Impact_: how much harm results.
 - **Risk exists only where a threat meets a vulnerability in an asset you care about.** Threat = external potential for harm; vulnerability = internal weakness.
 - **Risk = likelihood × impact.** A frequent but trivial event is low risk, and so is a catastrophic but near-impossible one. The goal is to prioritize, not to eliminate.
 - **Risk matrix**: likelihood on one axis and impact on the other, banded into low, medium, and high.
 - **Lifecycle (continuous):** identify → assess → treat → monitor → back to identify.
   - Identification comes first. Monitoring is what makes the process ongoing.
-  - *Identification* sources: asset inventory, scans, pen tests, audits, threat intel, incident history, interviews. The output is a **risk register** (risk, owner, rating, treatment).
+  - _Identification_ sources: asset inventory, scans, pen tests, audits, threat intel, incident history, interviews. The output is a **risk register** (risk, owner, rating, treatment).
 
-| | Qualitative | Quantitative |
-|---|---|---|
-| Output | Ratings (low/medium/high, 1–5) | Money: asset value, cost per incident, expected annual loss |
-| Basis | Expert judgment, workshops | Data and frequency |
-| Plus | Fast, cheap, easy to explain | Supports cost-benefit decisions |
-| Minus | Subjective | Needs good data and effort |
-| Exam cue | "risk matrix", "high/medium/low" | dollar figures, "expected loss" |
+|          | Qualitative                      | Quantitative                                                |
+| -------- | -------------------------------- | ----------------------------------------------------------- |
+| Output   | Ratings (low/medium/high, 1–5)   | Money: asset value, cost per incident, expected annual loss |
+| Basis    | Expert judgment, workshops       | Data and frequency                                          |
+| Plus     | Fast, cheap, easy to explain     | Supports cost-benefit decisions                             |
+| Minus    | Subjective                       | Needs good data and effort                                  |
+| Exam cue | "risk matrix", "high/medium/low" | dollar figures, "expected loss"                             |
 
 - **Four treatments:**
 
-| Response | Meaning | Cue |
-|---|---|---|
-| Avoid | Stop or never start the risky activity | "discontinue", "cancel the project" |
-| Mitigate | Add controls to cut likelihood or impact | patching, firewalls, training, backups |
-| Transfer | Shift the financial consequences to a third party | insurance, outsourcing |
-| Accept | A documented, authorized decision to carry the risk | "leadership signs off" |
+| Response | Meaning                                             | Cue                                    |
+| -------- | --------------------------------------------------- | -------------------------------------- |
+| Avoid    | Stop or never start the risky activity              | "discontinue", "cancel the project"    |
+| Mitigate | Add controls to cut likelihood or impact            | patching, firewalls, training, backups |
+| Transfer | Shift the financial consequences to a third party   | insurance, outsourcing                 |
+| Accept   | A documented, authorized decision to carry the risk | "leadership signs off"                 |
 
 - **Traps:**
   - Avoid ends the activity, while mitigate keeps it running with controls.
@@ -92,12 +92,12 @@ The most heavily weighted CC domain, and the vocabulary base for the other four.
   - "Voluntary" can still be required by contract, or cited by a regulator as evidence of due care.
 - **External standards bodies:** ISO/IEC, NIST, and CIS (configuration benchmarks and prioritized controls). Adopting one turns it into an internal mandatory standard.
 
-| Document | Mandatory? | Detail | Example |
-|---|---|---|---|
-| Policy | Yes | High-level management intent, technology-neutral | "Sensitive data must be protected from unauthorized access" |
-| Standard | Yes | Specific, measurable values | "Laptops use AES-256 full-disk encryption" |
-| Procedure | Yes | Numbered, step-by-step tasks | Steps to reset a password after verifying the caller |
-| Guideline | **No** | Recommended practice | "Consider a passphrase of several unrelated words" |
+| Document  | Mandatory? | Detail                                           | Example                                                     |
+| --------- | ---------- | ------------------------------------------------ | ----------------------------------------------------------- |
+| Policy    | Yes        | High-level management intent, technology-neutral | "Sensitive data must be protected from unauthorized access" |
+| Standard  | Yes        | Specific, measurable values                      | "Laptops use AES-256 full-disk encryption"                  |
+| Procedure | Yes        | Numbered, step-by-step tasks                     | Steps to reset a password after verifying the caller        |
+| Guideline | **No**     | Recommended practice                             | "Consider a passphrase of several unrelated words"          |
 
 - Two axes decide every classification: mandatory or not (only the guideline is optional), and level of detail (policy → standard → procedure).
 - Policies stay high-level so they don't need re-approval every time a product changes.
@@ -117,9 +117,9 @@ The most heavily weighted CC domain, and the vocabulary base for the other four.
 - **Control**: any safeguard that reduces risk to an asset.
 - There are two independent labels. **Type** is how the control is implemented. **Function** is what it achieves.
 - **Types:**
-  - *Technical (logical)*: enforced automatically by hardware or software. Examples: firewalls, encryption, ACLs, IDS/IPS, MFA, anti-malware.
-  - *Administrative (managerial)*: people and process. Examples: policies, procedures, awareness training, background checks, risk assessments, separation of duties, job rotation, IR and BC plans.
-  - *Physical*: protect tangible spaces and equipment. Examples: locks, guards, fences, badges and readers, CCTV, mantraps (access control vestibules), lighting, bollards, fire suppression.
+  - _Technical (logical)_: enforced automatically by hardware or software. Examples: firewalls, encryption, ACLs, IDS/IPS, MFA, anti-malware.
+  - _Administrative (managerial)_: people and process. Examples: policies, procedures, awareness training, background checks, risk assessments, separation of duties, job rotation, IR and BC plans.
+  - _Physical_: protect tangible spaces and equipment. Examples: locks, guards, fences, badges and readers, CCTV, mantraps (access control vestibules), lighting, bollards, fire suppression.
 - **Enforcement test:** ask what actually enforces it. Technology acting on its own → technical. Humans following rules → administrative. A barrier around a place → physical.
 - **Boundary traps:**
   - A written password policy is administrative, while the login system rejecting short passwords is technical.
@@ -128,31 +128,31 @@ The most heavily weighted CC domain, and the vocabulary base for the other four.
   - A hardware firewall is technical, because it governs network access.
 - **Functions:**
 
-| Function | Does | Examples |
-|---|---|---|
-| Preventive | Blocks before it happens | Locked door, firewall rule, MFA, training |
-| Detective | Spots and records it | IDS, log review, CCTV review, audits |
-| Corrective | Restores after it happens | Restore from backup, patch the exploited flaw, quarantine malware |
-| Deterrent | Discourages the attempt | Warning signs, visible cameras, visible guards |
+| Function     | Does                                              | Examples                                                            |
+| ------------ | ------------------------------------------------- | ------------------------------------------------------------------- |
+| Preventive   | Blocks before it happens                          | Locked door, firewall rule, MFA, training                           |
+| Detective    | Spots and records it                              | IDS, log review, CCTV review, audits                                |
+| Corrective   | Restores after it happens                         | Restore from backup, patch the exploited flaw, quarantine malware   |
+| Deterrent    | Discourages the attempt                           | Warning signs, visible cameras, visible guards                      |
 | Compensating | Substitutes when the ideal control isn't feasible | Isolate and closely monitor an unpatchable legacy or medical device |
 
 - **Deterrent vs preventive:** ask whether it still works if the attacker ignores it. A lock does (preventive). A sign does not (deterrent).
 - **IDS vs IPS:** an IDS is technical and detective. An IPS is technical and preventive.
 - **One type, often several functions:** CCTV is physical, detective, and deterrent. A fence is physical, deterrent, and preventive.
 - **Defense in depth (layered security):** stack all three types so one failure is caught by the next. MFA backs up a phished password, disk encryption protects a stolen drive, and separation of duties limits an insider.
-- **Trap:** if the question asks for a *type*, don't answer with a function such as "detective."
+- **Trap:** if the question asks for a _type_, don't answer with a function such as "detective."
 
 📖 Full lesson: [Security Controls: Technical, Administrative, and Physical Types](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/security-controls-technical-administrative-physical/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
 
 ## Maintain professional and ethical conduct
 
 - **Why a code:** security staff hold broad, privileged access. A published code makes trust institutional and gives you firm grounds to refuse unethical orders.
-- **Due care** = *doing*. Take the precautions a prudent person would take (the **prudent person rule**): patch, turn on MFA, back up, encrypt, train, respond. Its failure is **negligence**.
-- **Due diligence** = *finding out*. The ongoing research and verification that shows what care is needed and whether it works: risk assessments, vendor reviews, audits, log reviews, and checking that patches landed.
+- **Due care** = _doing_. Take the precautions a prudent person would take (the **prudent person rule**): patch, turn on MFA, back up, encrypt, train, respond. Its failure is **negligence**.
+- **Due diligence** = _finding out_. The ongoing research and verification that shows what care is needed and whether it works: risk assessments, vendor reviews, audits, log reviews, and checking that patches landed.
 - The two form a loop: diligence informs care, and further diligence verifies it.
 - **Cues:** researching, assessing, evaluating, or verifying → due diligence. Implementing, fixing, or "prudent person" → due care.
 - **ISC2 Code of Ethics** = a preamble plus four mandatory canons. Adherence is a **condition of certification** for every ISC2 member and certification holder, CC included.
-  - The preamble stresses adhering to high standards, *and being seen to adhere*.
+  - The preamble stresses adhering to high standards, _and being seen to adhere_.
 - **Canons, in priority order:**
   1. Protect society, the common good, necessary public trust and confidence, and the infrastructure.
   2. Act honorably, honestly, justly, responsibly, and legally.
@@ -164,7 +164,7 @@ The most heavily weighted CC domain, and the vocabulary base for the other four.
   - Push for fixing and disclosure **through proper channels**: escalate internally, document, and follow lawful disclosure.
 - **Canon 2 is a floor:** an illegal act always violates the Code, but being legal alone is not enough.
 - **Enforcement:** complaints go to ISC2 with evidence and are reviewed by an ethics committee. Sanctions go up to **revocation**. Filing a baseless complaint is itself unethical.
-- **Answering method:** pick the right priority *and* a responsible method. Distractors often pair the right priority with a reckless act, such as going to the press first.
+- **Answering method:** pick the right priority _and_ a responsible method. Distractors often pair the right priority with a reckless act, such as going to the press first.
 
 📖 Full lesson: [ISC2 Code of Ethics, Due Care, and Due Diligence for the CC Exam](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/isc2-code-of-ethics-due-care-due-diligence/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
 

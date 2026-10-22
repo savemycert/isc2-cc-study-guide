@@ -28,7 +28,7 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 | Questions | 100–125 |
 | Time limit | 120 min |
 | Passing score | 700 / 1000 |
-| Format | Adaptive (CAT), multiple choice |
+| Format | Adaptive (CAT), multiple choice & more |
 | Exam fee | $199 |
 | Valid for | 3 years |
 
@@ -85,8 +85,8 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 - [ ] **Understand governance concepts**
   <br>Regulations and laws; frameworks and guidelines; and policies, standards (e.g., ISO, Center for Internet Security), and procedures.
   - 📖 Lesson: [Security Governance: Laws, Frameworks, Policies, Standards, Procedures](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/security-governance-laws-frameworks-policies/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
-  - Must know: Laws and regulations are mandatory, externally imposed, and enforced with penalties
-  - Must know: GDPR protects EU personal data; HIPAA protects US health information: both are laws, not frameworks
+  - Must know: Laws and regulations are mandatory, externally imposed, and enforced by government regulators with penalties
+  - Must know: GDPR reaches non-EU organizations that offer goods or services to, or monitor, people in the EU; it turns on location, not citizenship
 - [ ] **Understand cybersecurity controls**
   <br>Technical controls, administrative controls, and physical controls, and how they combine to reduce risk.
   - 📖 Lesson: [Security Controls: Technical, Administrative, and Physical Types](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/security-controls-technical-administrative-physical/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
@@ -95,8 +95,8 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 - [ ] **Maintain professional and ethical conduct**
   <br>Professional code of conduct; due care and due diligence; and the ISC2 Code of Ethics.
   - 📖 Lesson: [ISC2 Code of Ethics, Due Care, and Due Diligence for the CC Exam](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/isc2-code-of-ethics-due-care-due-diligence/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
-  - Must know: Due care is action: taking the reasonable precautions a prudent person would take.
-  - Must know: Due diligence is investigation: the ongoing research and verification that informs due care.
+  - Must know: Due care is action: taking the reasonable precautions a prudent person would take; falling below that standard is negligence.
+  - Must know: Due diligence is investigation and verification: the ongoing research and checking that informs due care and confirms it works.
 
 ### Domain 2: Security Governance
 
@@ -118,7 +118,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
   <br>Organizational culture (importance of security, security leadership) and awareness concepts (social engineering, password protection, phishing).
   - 📖 Lesson: [Security Awareness: Social Engineering, Phishing, and Password Hygiene](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/security-awareness-social-engineering-phishing/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
   - Must know: Security is everyone's responsibility; leadership tone from the top and a blame-free reporting culture make awareness effective
-  - Must know: Social engineering manipulates people using authority, urgency, scarcity, familiarity, intimidation, and social proof
+  - Must know: Executives get no exemptions: reduce friction with an easier factor such as a hardware key, because whaling targets need MFA most
 - [ ] **Measure cybersecurity effectiveness**
   <br>Key metrics and Key Risk Indicators (KRIs); and dashboards, scorecards, and reports.
   - 📖 Lesson: [Measuring Security Effectiveness: Metrics, KPIs, and Key Risk Indicators](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/measuring-security-effectiveness-metrics-kris/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
@@ -134,13 +134,13 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 - [ ] **Understand identity life cycle management**
   <br>Roles definition, provisioning, review, and deprovisioning; and identity frameworks and tools.
   - 📖 Lesson: [Identity Life Cycle Management: Provisioning, Review, and Deprovisioning](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/identity-lifecycle-management-provisioning-deprovisioning/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
-  - Must know: The identity life cycle is roles definition, provisioning, review, and deprovisioning, mapped to Joiner-Mover-Leaver.
-  - Must know: Define the access a role needs before granting it, and provision only that access: least privilege starts at provisioning.
+  - Must know: The identity life cycle is roles definition, provisioning, review and deprovisioning; it is a loop, and recurring review findings are fixed in the role definition.
+  - Must know: Provision from the job's own role profile only: never copy a colleague's or manager's access, and have the resource owner approve any exception before it is granted.
 - [ ] **Understand logical access controls**
   <br>The Principle of Least Privilege (PoLP), Separation of Duties (SoD), and access control models (e.g., DAC, MAC, RBAC).
   - 📖 Lesson: [Logical Access Controls: Least Privilege, DAC, MAC, and RBAC](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/logical-access-controls-least-privilege-rbac/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
-  - Must know: Least privilege: grant the minimum access the job requires; need-to-know further restricts specific information.
-  - Must know: Separation of Duties splits a sensitive process so no one person can commit and conceal fraud; collusion becomes required.
+  - Must know: Least privilege: the minimum access current duties require, no more and no less, ending when the job or contract ends.
+  - Must know: Administrators use a standard account daily and a personal privileged account only when needed; shared admin accounts destroy accountability.
 
 ### Domain 4: Networking and Cloud Security Concepts
 
@@ -152,7 +152,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
   <br>Networking concepts (OSI and TCP/IP models, IPv4/IPv6, VPN); firewalls (ports, applications); wireless (Wi-Fi, Bluetooth); and embedded systems (Industrial Control Systems) and the Internet of Things (IoT).
   - 📖 Lesson: [Network Security Basics: OSI Model, TCP/IP, Firewalls, and VPNs](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/network-security-osi-tcpip-firewalls-vpn/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
   - Must know: The OSI model has seven layers; the TCP/IP model has four, with the TCP/IP Application layer covering OSI layers 5 to 7.
-  - Must know: IP addresses and routing are Layer 3; MAC addresses and switches are Layer 2; TCP and UDP with port numbers are Layer 4.
+  - Must know: IP addresses and routing are Layer 3; MAC addresses (48-bit, six hex pairs) and switches are Layer 2; TCP and UDP with port numbers are Layer 4.
 - [ ] **Understand network security architecture**
   <br>Network segmentation (firewall zones, VLANs, micro-segmentation); Defense in Depth; and Zero Trust (ZT).
   - 📖 Lesson: [Network Security Architecture: Zero Trust, Defense in Depth, Segmentation](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/network-security-architecture-zero-trust-defense-in-depth/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
@@ -173,28 +173,28 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 - [ ] **Understand data security**
   <br>Data handling (classification, labeling, masking, sanitization); and encryption (symmetric, asymmetric, hashing, quantum-resistant cryptography).
   - 📖 Lesson: [Data Security: Classification, Masking, Sanitization, and Encryption Basics](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/data-security-classification-encryption/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
-  - Must know: Classification labels data by sensitivity (for example public, internal, confidential, restricted), and the label determines how strongly the data is protected.
-  - Must know: Masking obscures displayed values (showing only the last four digits); the underlying data still exists and there is no key to reverse it.
+  - Must know: Classification labels data by sensitivity (for example public, internal, confidential, restricted) and determines its protection; labeling marks the asset itself so DLP tools, gateways and people can enforce the class.
+  - Must know: Classified data entered into a public generative AI service is data leakage (a confidentiality loss), not model poisoning, drift or prompt injection; AI-use rules are set per classification level, and labels let DLP block labeled data bound for public AI without banning the tool.
 - [ ] **Understand security operations**
   <br>Logging and monitoring of security events; security event triage (incident use cases, prioritization, correlation); threat actors (types, motivations); cyber threat intelligence; and threat frameworks.
   - 📖 Lesson: [Security Operations: Logging, Monitoring, SIEM and Threat Intelligence](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/security-operations-logging-monitoring-threat-intelligence/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
   - Must know: Logs are the record of system events; monitoring means reviewing them continuously, not just after a breach.
-  - Must know: A SIEM aggregates, normalizes, and correlates logs from across the environment and raises alerts; the SOC operates it.
+  - Must know: A SIEM aggregates, normalizes, and correlates logs from across the environment and raises alerts; the SOC is the security team that operates it, while a NOC watches network availability and performance.
 - [ ] **Understand Incident Response (IR)**
   <br>Implementing an Incident Response Plan (IRP) with data-handling policy; and Incident Response exercises (testing, tabletop).
   - 📖 Lesson: [Incident Response: The IR Plan, Phases, CSIRT and Tabletop Exercises](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/incident-response-plan-tabletop-exercises/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
-  - Must know: An event is any observable occurrence; an incident is an event that harms or threatens confidentiality, integrity, or availability.
-  - Must know: The IRP is written and approved before an incident and defines roles, criteria, escalation paths, and procedures.
+  - Must know: An event is any observable occurrence; an incident is an event that harms or threatens confidentiality, integrity, or availability, or violates security policy.
+  - Must know: The IRP is written and approved before an incident and defines criteria, roles and decision authority, escalation paths, procedures, and communication rules.
 - [ ] **Understand asset protection**
   <br>Asset lifecycle management (End Of Life software and devices); and configuration and change management.
   - 📖 Lesson: [Asset Lifecycle, Configuration Management, and Change Management](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/asset-protection-lifecycle-configuration-change-management/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
   - Must know: You cannot protect what you do not know you have: the asset inventory is the foundation of asset protection.
-  - Must know: The asset lifecycle runs acquisition, deployment, use, maintenance, and secure disposal, with security duties at every stage.
+  - Must know: The asset lifecycle runs acquisition, deployment, use, maintenance, and secure disposal; an asset is recorded at acquisition, even while it waits in storage.
 - [ ] **Understand security testing**
   <br>Security readiness testing (blue, purple, and red teaming); application testing (vulnerability scanning, static and dynamic analysis, threat modeling); and physical penetration testing (phishing, tailgating, impersonation).
   - 📖 Lesson: [Security Testing: Red, Blue, and Purple Teams, Scanning, SAST, and DAST](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/security-testing-red-blue-purple-teaming/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
-  - Must know: Red team attacks, blue team defends, purple team is red and blue collaborating to improve both.
-  - Must know: Vulnerability scanning is automated, broad, and identifies known weaknesses; it does not exploit them.
+  - Must know: Red team attacks, blue team defends, purple team is red and blue collaborating to improve both; the white team referees and oversees the exercise.
+  - Must know: An unannounced red team measures the blue team's unaided detection and response; purple teaming improves detections but cannot measure unaided performance.
 
 ## How to study for CC
 

@@ -6,7 +6,7 @@ Only two sub-domains, but a fifth of the exam. Questions are short scenarios: wh
 
 - **Goal:** every account has an owner, every permission has a reason, and nothing lingers after someone moves on. Most access failures are life cycle failures, such as a departed contractor's account that was never disabled.
 - **Four activities in the CC outline:**
-  1. **Roles definition**: design the access a job needs *before* anyone is hired into it.
+  1. **Roles definition**: design the access a job needs _before_ anyone is hired into it.
   2. **Provisioning**: create the identity and grant that predefined access.
   3. **Review**: periodically confirm the access still matches the current job.
   4. **Deprovisioning**: disable or remove access when the person leaves or changes role.
@@ -35,18 +35,18 @@ Only two sub-domains, but a fifth of the exam. Questions are short scenarios: wh
   - **Involuntary termination:** disable at or before the moment the person is told.
   - Also collect badges, tokens, and equipment, and remove group memberships, shared mailboxes, and third-party or cloud accounts. Missing one cloud app still leaves an orphan.
 
-| JML event | Action | Risk if mishandled |
-|---|---|---|
-| Joiner (starts) | Provision a unique account with role-defined access | Over-provisioning |
-| Mover (changes role) | Add new-role access **and revoke old-role access** | Privilege creep |
-| Leaver (exits) | Deprovision promptly: disable, then remove per retention | Orphaned account |
+| JML event            | Action                                                   | Risk if mishandled |
+| -------------------- | -------------------------------------------------------- | ------------------ |
+| Joiner (starts)      | Provision a unique account with role-defined access      | Over-provisioning  |
+| Mover (changes role) | Add new-role access **and revoke old-role access**       | Privilege creep    |
+| Leaver (exits)       | Deprovision promptly: disable, then remove per retention | Orphaned account   |
 
 - **Worked example:** a billing clerk moves to the audit team. Grant audit access and **strip the billing write rights**, since an auditor who can edit the records under audit breaks separation of duties.
 - **Tools, recognition only:**
-  - *Directory service*: the central, authoritative store of accounts, groups, and attributes. It answers "who exists."
-  - *Identity provider (IdP)*: authenticates users and sends identity assertions to applications, so each app doesn't keep its own passwords.
-  - *Single sign-on (SSO)*: log in once to reach many apps. It reduces password fatigue but concentrates risk, so protect it with MFA.
-  - *IAM / IGA*: runs the life cycle. It automates provisioning, routes access requests for approval, runs recertification campaigns, and logs who approved what.
+  - _Directory service_: the central, authoritative store of accounts, groups, and attributes. It answers "who exists."
+  - _Identity provider (IdP)_: authenticates users and sends identity assertions to applications, so each app doesn't keep its own passwords.
+  - _Single sign-on (SSO)_: log in once to reach many apps. It reduces password fatigue but concentrates risk, so protect it with MFA.
+  - _IAM / IGA_: runs the life cycle. It automates provisioning, routes access requests for approval, runs recertification campaigns, and logs who approved what.
 - **HR-driven automation:** a hire or termination recorded in HR creates or disables accounts within minutes. That removes the human delay that creates orphans, and it applies role profiles consistently.
 - **Trigger words:** new hire → provisioning; transferred or promoted → review and privilege creep; resigned or terminated → immediate deprovisioning; recertification or attestation → access review.
 
@@ -68,12 +68,12 @@ Only two sub-domains, but a fifth of the exam. Questions are short scenarios: wh
 - **Dual control**: two people act together on the **same step at the same time** (two keys, a split master password). SoD instead assigns **different stages** to different people.
 - **Job rotation** and **mandatory vacations**: mainly **detective**. A long-running fraud tends to surface when someone else takes over the work (rotation also cross-trains staff).
 
-| Model | Who decides | Mechanism | Where you see it | Cue |
-|---|---|---|---|---|
-| DAC (Discretionary) | The resource **owner** | Owner-set permissions and ACLs | Mainstream operating systems, file sharing | "creator decides", "user shares a file" |
-| MAC (Mandatory) | The **system**, per central policy | Object **labels** vs subject **clearances** | Military, intelligence, classified government | "classification", "clearance", "cannot override" |
-| RBAC (Role-based) | Admins, through **roles** | Permissions attached to job roles | Large enterprises | "job function", "same access as the team" |
-| ABAC (Attribute-based) | A policy engine | Rules over subject, object, action, and environment attributes | Fine-grained and dynamic environments | "department + managed device + business hours" |
+| Model                  | Who decides                        | Mechanism                                                      | Where you see it                              | Cue                                              |
+| ---------------------- | ---------------------------------- | -------------------------------------------------------------- | --------------------------------------------- | ------------------------------------------------ |
+| DAC (Discretionary)    | The resource **owner**             | Owner-set permissions and ACLs                                 | Mainstream operating systems, file sharing    | "creator decides", "user shares a file"          |
+| MAC (Mandatory)        | The **system**, per central policy | Object **labels** vs subject **clearances**                    | Military, intelligence, classified government | "classification", "clearance", "cannot override" |
+| RBAC (Role-based)      | Admins, through **roles**          | Permissions attached to job roles                              | Large enterprises                             | "job function", "same access as the team"        |
+| ABAC (Attribute-based) | A policy engine                    | Rules over subject, object, action, and environment attributes | Fine-grained and dynamic environments         | "department + managed device + business hours"   |
 
 - **DAC:** flexible and fast for collaboration. The weakness is that security depends on many owners choosing well. Owners overshare and forget to revoke, malware running as the user inherits their discretion, and there is no central guarantee that policy is applied.
 - **MAC:** the **most rigid and restrictive** model. Even a file's creator cannot relabel or share it. A "secret" clearance cannot open "top secret" data. The cost is labeling and clearance overhead and slow sharing, so it is worth it only where confidentiality outweighs convenience.
