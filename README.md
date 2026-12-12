@@ -1,6 +1,6 @@
 # CC Study Guide: ISC2 Certified in Cybersecurity (CC)
 
-A free, open study guide for the **ISC2 Certified in Cybersecurity (CC) (CC)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full free lesson for every topic.
+A free, open study guide for the **ISC2 Certified in Cybersecurity (CC)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full free lesson for every topic.
 
 Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide), where you can read every lesson free, [practice with explained questions](https://www.savemycert.com/practice/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide) and [take timed mock exams](https://www.savemycert.com/mocks/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide).
 

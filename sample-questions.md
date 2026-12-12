@@ -1,6 +1,6 @@
 # CC Sample Questions with Answers
 
-20 worked practice questions for the **ISC2 Certified in Cybersecurity (CC) (CC)** exam. Try each one before you open the answer.
+20 worked practice questions for the **ISC2 Certified in Cybersecurity (CC)** exam. Try each one before you open the answer.
 
 For many more, with the same explanation on every option, use the [CC practice questions](https://www.savemycert.com/practice/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide) on SaveMyCert.
 
