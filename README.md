@@ -1,8 +1,8 @@
 # CC Study Guide: ISC2 Certified in Cybersecurity (CC)
 
-A free, open study guide for the **ISC2 Certified in Cybersecurity (CC)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full free lesson for every topic.
+A free, open study guide for the **ISC2 Certified in Cybersecurity (CC)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full lesson for every topic.
 
-Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide), where you can read every lesson free, [practice with explained questions](https://www.savemycert.com/practice/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide) and [take timed mock exams](https://www.savemycert.com/mocks/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide).
+Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide), where a free account opens every lesson, with [explained practice questions](https://www.savemycert.com/practice/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide) every day and one free 10-question timed mock. Unlimited practice and full-length [mock exams](https://www.savemycert.com/mocks/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide) are a one-time paid upgrade.
 
 ## Contents
 
@@ -64,11 +64,11 @@ ISC2 publishes some weights with decimals (for example 17.3%). The figures here 
 
 ## Syllabus checklist
 
-Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the complete, free lesson.
+Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the full lesson. Lesson overviews are open to everyone, and a free account opens the complete notes.
 
 ### Domain 1: Security Principles
 
-**Weight: 24%.** Core cybersecurity concepts, risk management, governance, controls, and professional ethics. Official weighting 24%.
+**Weight: 24%.** Core cybersecurity concepts, risk management, governance, controls, and professional ethics.
 
 📝 Revision notes: [Domain 1: Security Principles](notes/domain-1-security-principles.md)
 
@@ -100,7 +100,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 2: Security Governance
 
-**Weight: 17%.** Governance, Risk, and Compliance; redundancy (BC/DR); security awareness; and measuring effectiveness. Official weighting 17.3%.
+**Weight: 17%.** Governance, Risk, and Compliance; redundancy (BC/DR); security awareness; and measuring effectiveness.
 
 📝 Revision notes: [Domain 2: Security Governance](notes/domain-2-security-governance.md)
 
@@ -127,7 +127,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 3: Identity And Access Management (IAM) Concepts
 
-**Weight: 20%.** Identity lifecycle management and logical access controls. Official weighting 20%.
+**Weight: 20%.** Identity lifecycle management and logical access controls.
 
 📝 Revision notes: [Domain 3: Identity And Access Management (IAM) Concepts](notes/domain-3-identity-and-access-management-iam-concepts.md)
 
@@ -144,7 +144,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 4: Networking and Cloud Security Concepts
 
-**Weight: 22%.** Network security, network security architecture, and cloud security. Official weighting 21.3%.
+**Weight: 22%.** Network security, network security architecture, and cloud security.
 
 📝 Revision notes: [Domain 4: Networking and Cloud Security Concepts](notes/domain-4-networking-and-cloud-security-concepts.md)
 
@@ -166,7 +166,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 5: Security Operations and Incident Response
 
-**Weight: 17%.** Data security, security operations, incident response, asset protection, and security testing. Official weighting 17.3%.
+**Weight: 17%.** Data security, security operations, incident response, asset protection, and security testing.
 
 📝 Revision notes: [Domain 5: Security Operations and Incident Response](notes/domain-5-security-operations-and-incident-response.md)
 
@@ -198,10 +198,10 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ## How to study for CC
 
-1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. Every lesson is free on the [CC revision notes](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide).
+1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. They are all in the [CC revision notes](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide), free with an account.
 2. **Practice straight after reading.** Answer [CC practice questions](https://www.savemycert.com/practice/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide) on the topic you just read. Each option comes with an explanation of why it is right or wrong.
 3. **Review what you got wrong**, re-read that lesson section, and tick the topic off only when you get its questions right.
-4. **Take a full-length [CC mock exam](https://www.savemycert.com/mocks/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)** under the real time limit. Aim to pass mocks comfortably before you book.
+4. **Take a full-length [CC mock exam](https://www.savemycert.com/mocks/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)** under the real time limit (full-length mocks need Pro). Aim to pass mocks comfortably before you book.
 5. **On the last day**, skim the [CC cheat sheet](https://www.savemycert.com/cheat-sheet/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide) instead of starting anything new.
 
 ## Sample questions
@@ -212,9 +212,9 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 - [ISC2 Certified in Cybersecurity exam outline](https://www.isc2.org/certifications/cc/cc-certification-exam-outline): the official source (ISC2)
 - [CC certification overview](https://www.savemycert.com/certifications/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide)
-- [CC revision notes](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide): every lesson, free to read
+- [CC revision notes](https://www.savemycert.com/revision/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide): every lesson, free with an account
 - [CC practice questions](https://www.savemycert.com/practice/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide): with an explanation on every option
-- [CC mock exams](https://www.savemycert.com/mocks/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide): full-length and timed
+- [CC mock exams](https://www.savemycert.com/mocks/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide): timed; one 10-question mock is free, full-length mocks need Pro
 - [CC cheat sheet](https://www.savemycert.com/cheat-sheet/isc2-certified-in-cybersecurity/?utm_source=github&utm_medium=readme&utm_campaign=isc2-cc-study-guide): the key facts on one page
 - [All certification study guides](https://github.com/savemycert/certification-study-guides)
 
